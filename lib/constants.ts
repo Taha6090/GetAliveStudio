@@ -1,0 +1,277 @@
+export const siteConfig = {
+  name: 'Get Alive Studio',
+  description: 'Premium digital studio creating stunning digital experiences',
+  url: 'https://getalive.studio',
+}
+
+export const navigation = [
+  { label: 'Home', href: '/' },
+  { label: 'Services', href: '/services' },
+  { label: 'Work', href: '/case-studies' },
+  { label: 'Blog', href: '/blog' },
+  { label: 'Team', href: '/team' },
+  { label: 'Contact', href: '/contact' },
+]
+
+export const services = [
+  {
+    id: 1,
+    title: 'Web Design',
+    description: 'Beautiful, responsive websites that convert visitors into customers.',
+    icon: '🎨',
+    features: ['UI/UX Design', 'Responsive Design', 'Design Systems'],
+  },
+  {
+    id: 2,
+    title: 'Web Development',
+    description: 'Fast, scalable web applications built with modern technologies.',
+    icon: '⚙️',
+    features: ['React & Next.js', 'Full Stack', 'Performance Optimization'],
+  },
+  {
+    id: 3,
+    title: 'Mobile Apps',
+    description: 'Native and cross-platform mobile applications for iOS and Android.',
+    icon: '📱',
+    features: ['iOS Development', 'Android Apps', 'React Native'],
+  },
+  {
+    id: 4,
+    title: 'E-Commerce',
+    description: 'Complete e-commerce solutions with payment integration and inventory management.',
+    icon: '🛒',
+    features: ['Store Setup', 'Payment Integration', 'Inventory Management'],
+  },
+  {
+    id: 5,
+    title: 'Brand Strategy',
+    description: 'Strategic brand development to make your mark in the digital world.',
+    icon: '🎯',
+    features: ['Brand Identity', 'Logo Design', 'Brand Guidelines'],
+  },
+  {
+    id: 6,
+    title: 'Digital Marketing',
+    description: 'Data-driven marketing strategies to grow your online presence.',
+    icon: '📊',
+    features: ['SEO Optimization', 'Social Media', 'Analytics'],
+  },
+  {
+    id: 7,
+    title: 'Content Creation',
+    description: 'Engaging content that tells your brand story and builds connections.',
+    icon: '✍️',
+    features: ['Copywriting', 'Video Production', 'Photography'],
+  },
+  {
+    id: 8,
+    title: 'Consulting',
+    description: 'Expert guidance to navigate the digital landscape and achieve goals.',
+    icon: '💼',
+    features: ['Strategy Sessions', 'Technical Audit', 'Growth Planning'],
+  },
+]
+
+export const caseStudies = [
+  {
+    id: 1,
+    title: 'E-Commerce Platform Redesign',
+    client: 'Fashion Retailer',
+    description: 'Transformed online store with new design increasing conversion by 45%.',
+    image: '/case-studies/E-commerce.png',
+    category: 'Web Design',
+    results: ['45% conversion increase', '30% faster load time', '250% ROI'],
+  },
+  {
+    id: 2,
+    title: 'SaaS Dashboard Development',
+    client: 'Analytics Startup',
+    description: 'Built comprehensive analytics dashboard serving 10k+ daily users.',
+    image: '/case-studies/SassDashboard.png',
+    category: 'Web Development',
+    results: ['10k+ daily users', '99.9% uptime', '$2M ARR growth'],
+  },
+  {
+    id: 3,
+    title: 'Mobile App Launch',
+    client: 'Fitness Brand',
+    description: 'Launched iOS and Android fitness tracking app with 100k downloads.',
+    image: '/case-studies/MoblileApp.png',
+    category: 'Mobile Apps',
+    results: ['100k downloads', '4.8 star rating', '50k active users'],
+  },
+  {
+    id: 4,
+    title: 'Brand Identity System',
+    client: 'Tech Startup',
+    description: 'Complete brand identity and guidelines for Series A tech company.',
+    image: '/case-studies/E-commerce.png',
+    category: 'Brand Strategy',
+    results: ['Brand guidelines', 'Logo & visual identity', 'Marketing assets'],
+  },
+  {
+    id: 5,
+    title: 'Marketing Campaign',
+    client: 'Beauty Brand',
+    description: 'Multi-channel marketing campaign generating $500k in sales.',
+    image: '/case-studies/E-commerce.png',
+    category: 'Digital Marketing',
+    results: ['$500k sales', '3.2x ROAS', '50k new customers'],
+  },
+  {
+    id: 6,
+    title: 'Content Strategy',
+    client: 'B2B SaaS',
+    description: 'Developed content strategy and created 50+ resources for lead generation.',
+    image: '/case-studies/E-commerce.png',
+    category: 'Content Creation',
+    results: ['50+ resources', '200% traffic growth', '100 qualified leads/month'],
+  },
+]
+
+export const blogPosts = [
+  {
+    id: 1,
+    title: 'The Future of Web Design in 2024',
+    excerpt: 'Emerging trends and technologies shaping the digital landscape.',
+    author: 'Sarah Chen',
+    date: '2024-04-15',
+    category: 'Design',
+    image: '/blog/future-web-design.jpg',
+    slug: 'future-web-design-2024',
+  },
+  {
+    id: 2,
+    title: 'Building Scalable React Applications',
+    excerpt: 'Best practices for architecting large-scale React applications.',
+    author: 'Alex Martinez',
+    date: '2024-04-10',
+    category: 'Development',
+    image: '/blog/react-scalable.jpg',
+    slug: 'scalable-react-apps',
+  },
+  {
+    id: 3,
+    title: 'Mobile-First Design Philosophy',
+    excerpt: 'Why mobile-first is essential in today digital world.',
+    author: 'Emma Liu',
+    date: '2024-04-05',
+    category: 'Design',
+    image: '/blog/mobile-first.jpg',
+    slug: 'mobile-first-philosophy',
+  },
+  {
+    id: 4,
+    title: 'Measuring Design Success',
+    excerpt: 'Key metrics and KPIs for evaluating design effectiveness.',
+    author: 'James Wilson',
+    date: '2024-03-30',
+    category: 'Strategy',
+    image: '/blog/design-metrics.jpg',
+    slug: 'measuring-design-success',
+  },
+  {
+    id: 5,
+    title: 'User Experience Best Practices',
+    excerpt: 'Create experiences that users love and come back for.',
+    author: 'Maria Garcia',
+    date: '2024-03-25',
+    category: 'UX',
+    image: '/blog/ux-best-practices.jpg',
+    slug: 'ux-best-practices',
+  },
+  {
+    id: 6,
+    title: 'The Power of Storytelling in Branding',
+    excerpt: 'How to use narrative to build emotional connections with your audience.',
+    author: 'David Brown',
+    date: '2024-03-20',
+    category: 'Branding',
+    image: '/blog/storytelling.jpg',
+    slug: 'storytelling-branding',
+  },
+]
+
+export const team = [
+  {
+    id: 1,
+    name: 'Sarah Chen',
+    role: 'Founder & Creative Director',
+    image: '/team/sarah.jpg',
+    bio: 'Visionary designer with 10+ years creating digital experiences for global brands.',
+    specialties: ['UI/UX Design', 'Brand Strategy', 'Creative Direction'],
+    social: {
+      twitter: 'https://twitter.com',
+      linkedin: 'https://linkedin.com',
+    },
+  },
+  {
+    id: 2,
+    name: 'Alex Martinez',
+    role: 'Lead Developer',
+    image: '/team/alex.jpg',
+    bio: 'Full-stack engineer passionate about building scalable, high-performance applications.',
+    specialties: ['React', 'Node.js', 'Cloud Architecture'],
+    social: {
+      twitter: 'https://twitter.com',
+      linkedin: 'https://linkedin.com',
+    },
+  },
+  {
+    id: 3,
+    name: 'Emma Liu',
+    role: 'UX Strategist',
+    image: '/team/emma.jpg',
+    bio: 'User research expert focused on creating human-centered digital solutions.',
+    specialties: ['UX Research', 'Usability Testing', 'Information Architecture'],
+    social: {
+      twitter: 'https://twitter.com',
+      linkedin: 'https://linkedin.com',
+    },
+  },
+  {
+    id: 4,
+    name: 'James Wilson',
+    role: 'Growth Strategist',
+    image: '/team/james.jpg',
+    bio: 'Data-driven strategist helping brands grow through digital innovation.',
+    specialties: ['Growth Strategy', 'Analytics', 'Conversion Optimization'],
+    social: {
+      twitter: 'https://twitter.com',
+      linkedin: 'https://linkedin.com',
+    },
+  },
+]
+
+export const testimonials = [
+  {
+    id: 1,
+    name: 'Jessica Brown',
+    company: 'Fashion Retailer CEO',
+    content: 'Get Alive transformed our online presence. The results spoke for themselves - 45% increase in conversions within three months.',
+    image: '/testimonials/jessica.jpg',
+  },
+  {
+    id: 2,
+    name: 'Marcus Johnson',
+    company: 'Tech Startup Founder',
+    content: 'Their team is professional, creative, and results-oriented. We went from zero to Series A with their support.',
+    image: '/testimonials/marcus.jpg',
+  },
+  {
+    id: 3,
+    name: 'Lisa Anderson',
+    company: 'E-Commerce Brand Manager',
+    content: 'Best investment we made. They delivered not just a beautiful site, but a strategic asset for growth.',
+    image: '/testimonials/lisa.jpg',
+  },
+]
+
+export const socialLinks = {
+  whatsapp: 'https://wa.me/1234567890',
+  telegram: 'https://t.me/getalive',
+  email: 'hello@getalive.studio',
+  instagram: 'https://instagram.com/getalive',
+  twitter: 'https://twitter.com/getalive',
+  linkedin: 'https://linkedin.com/company/getalive-studio',
+}

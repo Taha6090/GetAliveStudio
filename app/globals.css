@@ -1,0 +1,355 @@
+@import 'tailwindcss';
+@import 'tw-animate-css';
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+ * ============================================================
+ *  60 - 30 - 10 COLOR RULE
+ *  60% → Deep dark navy (background, body, large sections)
+ *  30% → Slightly elevated surface (cards, nav, footer)
+ *  10% → Electric violet accent (buttons, badges, CTAs only)
+ * ============================================================
+ */
+
+:root {
+  /* === 60% — Dominant light neutral === */
+  --background: oklch(0.97 0.003 255);     /* near-white with faint cool tint */
+
+  /* === 30% — Secondary surface === */
+  --card: oklch(1 0 0);                     /* pure white cards */
+  --card-foreground: oklch(0.13 0.02 260);
+
+  /* === 10% — Accent: deep indigo-violet === */
+  --accent: oklch(0.50 0.24 280);
+  --accent-foreground: oklch(0.99 0 0);
+
+  /* --- Supporting tokens --- */
+  --foreground: oklch(0.13 0.02 260);
+  --popover: oklch(1 0 0);
+  --popover-foreground: oklch(0.13 0.02 260);
+  --primary: oklch(0.50 0.24 280);
+  --primary-foreground: oklch(0.99 0 0);
+  --secondary: oklch(0.93 0.01 255);        /* 30% surface tint — muted sections */
+  --secondary-foreground: oklch(0.30 0.02 260);
+  --muted: oklch(0.93 0.01 255);
+  --muted-foreground: oklch(0.50 0.02 260);
+  --destructive: oklch(0.577 0.245 27.325);
+  --destructive-foreground: oklch(0.577 0.245 27.325);
+  --border: oklch(0.88 0.01 255);
+  --input: oklch(0.88 0.01 255);
+  --ring: oklch(0.50 0.24 280);
+  --chart-1: oklch(0.50 0.24 280);
+  --chart-2: oklch(0.60 0.15 220);
+  --chart-3: oklch(0.65 0.12 195);
+  --chart-4: oklch(0.65 0.12 160);
+  --chart-5: oklch(0.65 0.12 320);
+  --radius: 0.625rem;
+  --sidebar: oklch(0.97 0.003 255);
+  --sidebar-foreground: oklch(0.13 0.02 260);
+  --sidebar-primary: oklch(0.50 0.24 280);
+  --sidebar-primary-foreground: oklch(0.99 0 0);
+  --sidebar-accent: oklch(0.50 0.24 280);
+  --sidebar-accent-foreground: oklch(0.99 0 0);
+  --sidebar-border: oklch(0.88 0.01 255);
+  --sidebar-ring: oklch(0.50 0.24 280);
+}
+
+.dark {
+  /* === 60% — Deep dark navy === */
+  --background: oklch(0.11 0.02 268);      /* dark navy — dominates */
+
+  /* === 30% — Elevated surface (cards, nav, footer) === */
+  --card: oklch(0.16 0.025 268);           /* slightly lighter panel */
+  --card-foreground: oklch(0.94 0.005 255);
+
+  /* === 10% — Electric violet accent === */
+  --accent: oklch(0.68 0.22 280);
+  --accent-foreground: oklch(0.11 0.02 268);
+
+  /* --- Supporting tokens --- */
+  --foreground: oklch(0.94 0.005 255);
+  --popover: oklch(0.16 0.025 268);
+  --popover-foreground: oklch(0.94 0.005 255);
+  --primary: oklch(0.68 0.22 280);
+  --primary-foreground: oklch(0.11 0.02 268);
+  --secondary: oklch(0.20 0.025 268);      /* 30% mid-surface for alternating sections */
+  --secondary-foreground: oklch(0.80 0.01 255);
+  --muted: oklch(0.20 0.02 268);
+  --muted-foreground: oklch(0.58 0.02 260);
+  --destructive: oklch(0.40 0.14 25);
+  --destructive-foreground: oklch(0.64 0.24 25);
+  --border: oklch(0.22 0.025 268);
+  --input: oklch(0.22 0.025 268);
+  --ring: oklch(0.68 0.22 280);
+  --chart-1: oklch(0.68 0.22 280);
+  --chart-2: oklch(0.65 0.15 220);
+  --chart-3: oklch(0.68 0.12 195);
+  --chart-4: oklch(0.68 0.12 160);
+  --chart-5: oklch(0.68 0.12 320);
+  --sidebar: oklch(0.16 0.025 268);
+  --sidebar-foreground: oklch(0.94 0.005 255);
+  --sidebar-primary: oklch(0.68 0.22 280);
+  --sidebar-primary-foreground: oklch(0.11 0.02 268);
+  --sidebar-accent: oklch(0.68 0.22 280);
+  --sidebar-accent-foreground: oklch(0.11 0.02 268);
+  --sidebar-border: oklch(0.22 0.025 268);
+  --sidebar-ring: oklch(0.68 0.22 280);
+}
+
+@theme inline {
+  --font-sans: 'Geist', 'Geist Fallback';
+  --font-mono: 'Geist Mono', 'Geist Mono Fallback';
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+  body {
+    @apply bg-background text-foreground;
+  }
+}
+
+/* =========================================
+   60-30-10 SURFACE HELPERS
+   Use these to stay within the rule
+========================================= */
+
+/* 60% — primary background surface */
+.surface-primary {
+  background-color: var(--background);
+}
+
+/* 30% — secondary elevated surface */
+.surface-secondary {
+  background-color: var(--card);
+}
+
+/* 10% — accent only for CTAs/highlights */
+.surface-accent {
+  background-color: var(--accent);
+  color: var(--accent-foreground);
+}
+
+/* =========================================
+   ACCENT-ONLY GRADIENT (10% budget)
+   Never stretch this across section backgrounds!
+========================================= */
+.gradient-accent {
+  background: linear-gradient(135deg,
+    oklch(0.50 0.24 280),
+    oklch(0.55 0.22 260)
+  );
+}
+
+.dark .gradient-accent {
+  background: linear-gradient(135deg,
+    oklch(0.68 0.22 280),
+    oklch(0.65 0.20 260)
+  );
+}
+
+/* Gradient text — used sparingly, only on 1 key word per heading */
+.gradient-text {
+  background: linear-gradient(135deg,
+    oklch(0.55 0.24 280),
+    oklch(0.55 0.20 255)
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+.dark .gradient-text {
+  background: linear-gradient(135deg,
+    oklch(0.72 0.22 280),
+    oklch(0.68 0.18 255)
+  );
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+  background-clip: text;
+}
+
+/* =========================================
+   GRADIENT BORDER — accent punch on neutral card
+========================================= */
+.gradient-border {
+  position: relative;
+}
+.gradient-border::before {
+  content: '';
+  position: absolute;
+  inset: 0;
+  border-radius: inherit;
+  padding: 1px;
+  background: linear-gradient(135deg,
+    oklch(0.55 0.24 280 / 0.6),
+    oklch(0.55 0.20 255 / 0.3)
+  );
+  -webkit-mask: linear-gradient(#fff 0 0) content-box,
+                linear-gradient(#fff 0 0);
+  -webkit-mask-composite: xor;
+  mask-composite: exclude;
+  pointer-events: none;
+}
+
+/* =========================================
+   AMBIENT HERO GLOW (subtle — 60% bg still dominates)
+========================================= */
+.hero-glow {
+  position: relative;
+  overflow: hidden;
+}
+.hero-glow::before {
+  content: '';
+  position: absolute;
+  top: -30%;
+  left: -10%;
+  width: 50%;
+  height: 70%;
+  background: radial-gradient(ellipse,
+    oklch(0.55 0.24 280 / 0.12) 0%,
+    transparent 70%
+  );
+  pointer-events: none;
+  animation: drift 10s ease-in-out infinite alternate;
+}
+.hero-glow::after {
+  content: '';
+  position: absolute;
+  bottom: -30%;
+  right: -10%;
+  width: 40%;
+  height: 60%;
+  background: radial-gradient(ellipse,
+    oklch(0.55 0.20 255 / 0.08) 0%,
+    transparent 70%
+  );
+  pointer-events: none;
+  animation: drift 13s ease-in-out infinite alternate-reverse;
+}
+
+/* =========================================
+   KEYFRAMES
+========================================= */
+@keyframes drift {
+  0%   { transform: translate(0, 0) scale(1); }
+  100% { transform: translate(5%, 7%) scale(1.08); }
+}
+
+@keyframes float {
+  0%, 100% { transform: translateY(0px); }
+  50%       { transform: translateY(-8px); }
+}
+
+@keyframes fade-up-stagger {
+  from { opacity: 0; transform: translateY(20px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+@keyframes scale-bounce {
+  0%   { transform: scale(0.92); opacity: 0; }
+  70%  { transform: scale(1.02); opacity: 1; }
+  100% { transform: scale(1); }
+}
+
+@keyframes shimmer-slide {
+  0%   { background-position: -200% center; }
+  100% { background-position:  200% center; }
+}
+
+@keyframes pulse-ring {
+  0%   { box-shadow: 0 0 0 0 oklch(0.55 0.24 280 / 0.35); }
+  70%  { box-shadow: 0 0 0 10px oklch(0.55 0.24 280 / 0); }
+  100% { box-shadow: 0 0 0 0 oklch(0.55 0.24 280 / 0); }
+}
+
+@keyframes slide-in-up {
+  from { opacity: 0; transform: translateY(28px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+
+/* =========================================
+   ANIMATION UTILITY CLASSES
+========================================= */
+.animate-float   { animation: float 4s ease-in-out infinite; }
+.animate-pulse-ring { animation: pulse-ring 2.5s ease-in-out infinite; }
+
+.animate-fade-up-1 { animation: fade-up-stagger 0.55s ease-out 0.05s both; }
+.animate-fade-up-2 { animation: fade-up-stagger 0.55s ease-out 0.15s both; }
+.animate-fade-up-3 { animation: fade-up-stagger 0.55s ease-out 0.25s both; }
+.animate-fade-up-4 { animation: fade-up-stagger 0.55s ease-out 0.35s both; }
+
+/* =========================================
+   CARD HOVER — lift with accent shadow (10% touch)
+========================================= */
+.card-hover {
+  transition: transform 0.28s ease, box-shadow 0.28s ease, border-color 0.28s ease;
+}
+.card-hover:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 16px 36px -10px oklch(0.55 0.24 280 / 0.18);
+}
+
+/* =========================================
+   BUTTON — accent (10%) on neutral (60%) body
+========================================= */
+.btn-accent {
+  background-color: var(--accent);
+  color: var(--accent-foreground);
+  transition: opacity 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
+}
+.btn-accent:hover {
+  opacity: 0.88;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 24px -6px oklch(0.55 0.24 280 / 0.45);
+}
+
+/* Outlined accent button */
+.btn-outline-accent {
+  border: 1.5px solid oklch(0.55 0.24 280 / 0.5);
+  color: var(--accent);
+  transition: background-color 0.2s ease, border-color 0.2s ease, transform 0.2s ease;
+}
+.btn-outline-accent:hover {
+  background-color: oklch(0.55 0.24 280 / 0.08);
+  border-color: var(--accent);
+  transform: translateY(-1px);
+}
